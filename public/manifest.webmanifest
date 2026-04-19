@@ -1,0 +1,18 @@
+{
+  "name": "Sagan om Ringen · Radioteater 1995",
+  "short_name": "Sagan om Ringen",
+  "description": "Svensk radioteater från 1995 baserad på J.R.R. Tolkiens Sagan om ringen. Lyssna i webbläsaren; pausa och återuppta när du vill.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101916",
+  "theme_color": "#101916",
+  "lang": "sv",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

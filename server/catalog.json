@@ -1,0 +1,784 @@
+{
+  "works": [
+    {
+      "slug": "avsnitt-01-skuggan-av-det-forflutna",
+      "title_sv": "Skuggan av det förflutna",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 1 av tretton: «Skuggan av det förflutna». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/01-0100_intro.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/02-0101.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/03-0102.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/04-0103.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/05-0104.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/06-0105.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/07-0106.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/08-0107.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/09-0108.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/10-0109.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/11-0110.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/12-0111.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/13-0112.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/14-0113.mp3",
+          "title_sv": "Del 14"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/15-0114.mp3",
+          "title_sv": "Del 15"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/16-0115.mp3",
+          "title_sv": "Del 16"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/17-0116.mp3",
+          "title_sv": "Del 17"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/18-0117.mp3",
+          "title_sv": "Del 18"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/19-0118.mp3",
+          "title_sv": "Del 19"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/20-0119.mp3",
+          "title_sv": "Del 20"
+        },
+        {
+          "filename": "episode1_skuggan_av_det_forflutna/21-0120.mp3",
+          "title_sv": "Del 21"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-02-de-svarta-ryttarna",
+      "title_sv": "De svarta ryttarna",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 2 av tretton: «De svarta ryttarna». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode2_de_svarta_ryttarna/01-0200.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/02-0201.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/03-0202.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/04-0203.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/05-0204.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/06-0205.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/07-0206.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/08-0207.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/09-0208.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/10-0209.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/11-0210.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/12-0211.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/13-0212.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/14-0213.mp3",
+          "title_sv": "Del 14"
+        },
+        {
+          "filename": "episode2_de_svarta_ryttarna/15-0214.mp3",
+          "title_sv": "Del 15"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-03-ringbararen",
+      "title_sv": "Ringbäraren",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 3 av tretton: «Ringbäraren». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode3_ringbararen/01-0300.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode3_ringbararen/02-0301.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode3_ringbararen/03-0302.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode3_ringbararen/04-0303.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode3_ringbararen/05-0304.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode3_ringbararen/06-0305.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode3_ringbararen/07-0306.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode3_ringbararen/08-0307.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode3_ringbararen/09-0308.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode3_ringbararen/10-0309.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode3_ringbararen/11-0310.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode3_ringbararen/12-0311.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode3_ringbararen/13-0312.mp3",
+          "title_sv": "Del 13"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-04-en-vandring-i-morker",
+      "title_sv": "En vandring i mörker",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 4 av tretton: «En vandring i mörker». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode4_en_vandring_i_morker/01-0400.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/02-0401.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/03-0402.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/04-0403.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/05-0404.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/06-0405.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/07-0406.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/08-0407.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/09-0408.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/10-0409.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/11-0410.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/12-0411.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/13-0412.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode4_en_vandring_i_morker/14-0413.mp3",
+          "title_sv": "Del 14"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-05-galadriels-spegel",
+      "title_sv": "Galadriels spegel",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 5 av tretton: «Galadriels spegel». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode5_galadriels_spegel/01-0500.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/02-0501.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/03-0502.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/04-0503.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/05-0504.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/06-0505.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/07-0506.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/08-0507.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/09-0508.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/10-0509.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/11-0510.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/12-0511.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode5_galadriels_spegel/13-0512.mp3",
+          "title_sv": "Del 13"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-06-den-gamle-i-skogen",
+      "title_sv": "Den gamle i skogen",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 6 av tretton: «Den gamle i skogen». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode6_den_gamle_i_skogen/01-0600.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/02-0601.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/03-0602.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/04-0603.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/05-0604.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/06-0605.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/07-0606.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/08-0607.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/09-0608.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/10-0609.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode6_den_gamle_i_skogen/11-0610.mp3",
+          "title_sv": "Del 11"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-07-lavskagge",
+      "title_sv": "Lavskägge",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 7 av tretton: «Lavskägge». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode7_lavskagge/01-0700.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode7_lavskagge/02-0701.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode7_lavskagge/03-0702.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode7_lavskagge/04-0703.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode7_lavskagge/05-0704.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode7_lavskagge/06-0705.mp3",
+          "title_sv": "Del 6"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-08-guldhallens-konung",
+      "title_sv": "Guldhallens konung",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 8 av tretton: «Guldhallens konung». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode8_guldhallens_konung/01-0800.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/02-0801.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/03-0802.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/04-0803.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/05-0804.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/06-0805.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/07-0806.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode8_guldhallens_konung/08-0807.mp3",
+          "title_sv": "Del 8"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-09-sarumans-stamma",
+      "title_sv": "Sarumans stämma",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 9 av tretton: «Sarumans stämma». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode9_sarumans_stamma/01-0900.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/02-0901.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/03-0902.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/04-0903.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/05-0904.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/06-0905.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/07-0906.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/08-0907.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/09-0908.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode9_sarumans_stamma/10-0909.mp3",
+          "title_sv": "Del 10"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-10-honmonsterts-hala",
+      "title_sv": "Honmonstrets håla",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 10 av tretton: «Honmonstrets håla». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode10_honmonsterts_hala/01-1000.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/02-1001.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/03-1002.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/04-1003.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/05-1004.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/06-1005.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/07-1006.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/08-1007.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/09-1008.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/10-1009.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/11-1010.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/12-1011.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/13-1012.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/14-1013.mp3",
+          "title_sv": "Del 14"
+        },
+        {
+          "filename": "episode10_honmonsterts_hala/15-1014.mp3",
+          "title_sv": "Del 15"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-11-slagen-pa-pelennors-slatt",
+      "title_sv": "Slaget på Pelennors slätt",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 11 av tretton: «Slaget på Pelennors slätt». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/01-track_01.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/02-track_02.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/03-track_03.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/04-track_04.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/05-track_05.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/06-track_06.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/07-track_07.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/08-track_08.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/09-track_09.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/10-track_10.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/11-track_11.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode11_slagen_pa_pelennors_slatt/12-track_12.mp3",
+          "title_sv": "Del 12"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-12-domedagsberget",
+      "title_sv": "Domedagsberget",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 12 av tretton: «Domedagsberget». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode12_domedagsberget/01-track_01.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode12_domedagsberget/02-track_02.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode12_domedagsberget/03-track_03.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode12_domedagsberget/04-track_04.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode12_domedagsberget/05-track_05.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode12_domedagsberget/06-track_06.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode12_domedagsberget/07-track_07.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode12_domedagsberget/08-track_08.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode12_domedagsberget/09-track_09.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode12_domedagsberget/10-track_10.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode12_domedagsberget/11-track_11.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode12_domedagsberget/12-track_12.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode12_domedagsberget/13-track_13.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode12_domedagsberget/14-track_14.mp3",
+          "title_sv": "Del 14"
+        }
+      ]
+    },
+    {
+      "slug": "avsnitt-13-de-gra-hamnarna",
+      "title_sv": "De grå hamnarna",
+      "original_title_en": null,
+      "description_sv": "Avsnitt 13 av tretton: «De grå hamnarna». Svensk radioteater från 1995 i Sveriges Radio P1, baserad på J.R.R. Tolkiens roman i översättning av Åke Ohlmarks. Dramatisering och regi: Tomas Blom; berättare: Sven Lindberg.",
+      "tracks": [
+        {
+          "filename": "episode13_de_gra_hamnarna/01-1300.mp3",
+          "title_sv": "Del 1"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/02-1301.mp3",
+          "title_sv": "Del 2"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/03-1302.mp3",
+          "title_sv": "Del 3"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/04-1303.mp3",
+          "title_sv": "Del 4"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/05-1304.mp3",
+          "title_sv": "Del 5"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/06-1305.mp3",
+          "title_sv": "Del 6"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/07-1306.mp3",
+          "title_sv": "Del 7"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/08-1307.mp3",
+          "title_sv": "Del 8"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/09-1308.mp3",
+          "title_sv": "Del 9"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/10-1309.mp3",
+          "title_sv": "Del 10"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/11-1310.mp3",
+          "title_sv": "Del 11"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/12-1311.mp3",
+          "title_sv": "Del 12"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/13-1312.mp3",
+          "title_sv": "Del 13"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/14-1313.mp3",
+          "title_sv": "Del 14"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/15-1314.mp3",
+          "title_sv": "Del 15"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/16-1315.mp3",
+          "title_sv": "Del 16"
+        },
+        {
+          "filename": "episode13_de_gra_hamnarna/17-1316.mp3",
+          "title_sv": "Del 17"
+        }
+      ]
+    }
+  ]
+}

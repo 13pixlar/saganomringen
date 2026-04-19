@@ -1,0 +1,21 @@
+# Example Nginx site for static SPA + /books media (MP3 + covers from episodes/).
+# After `npm run build`, point root at dist/ and alias episodes/ for /books/.
+
+server {
+    listen 443 ssl http2;
+    server_name example.com;
+
+    root /var/www/saganomringen/dist;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location /books/ {
+        alias /var/www/saganomringen/episodes/;
+        add_header Accept-Ranges bytes;
+        types { }
+        default_type application/octet-stream;
+    }
+}
