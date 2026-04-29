@@ -87,34 +87,38 @@ export function HomePage() {
         <meta name="twitter:image" content={ogImage} />
         <script type="application/ld+json">{JSON.stringify(websiteLd)}</script>
       </Helmet>
-      <div className="space-y-2">
-        <p className="text-muted-foreground font-sans text-xs font-medium uppercase tracking-wider">
-          Sveriges Radio · P1 · 1995
-        </p>
-        <h1 className="font-serif text-3xl tracking-tight md:text-4xl">Bibliotek</h1>
-        <p className="text-muted-foreground max-w-2xl text-sm leading-relaxed">
-          Svensk radioteater baserad på Åke Ohlmarks översättning av J.R.R. Tolkiens Sagan om ringen.
-          Sändes sommar–höst 1995. Lyssna i webbläsaren; pausa och återuppta när du vill.
-        </p>
-      </div>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
+        <div className="space-y-2 sm:w-1/2">
+          <p className="text-muted-foreground font-sans text-xs font-medium uppercase tracking-wider">
+            Sveriges Radio · P1 · 1995
+          </p>
+          <h1 className="font-serif text-3xl tracking-tight md:text-4xl">Bibliotek</h1>
+          <p className="text-muted-foreground text-sm leading-relaxed">
+            Svensk radioteater baserad på Åke Ohlmarks översättning av J.R.R. Tolkiens Sagan om ringen.
+            Sändes sommar–höst 1995. Lyssna i webbläsaren; pausa och återuppta när du vill.
+          </p>
+        </div>
 
-      {resume && resume.trackId && (
-        <Card className="border-primary/40 bg-primary/5">
-          <CardHeader className="flex flex-row items-center justify-between gap-4 space-y-0">
-            <div>
-              <CardTitle className="text-lg">Fortsätt lyssna</CardTitle>
-              <CardDescription>
-                {resume.trackTitle ?? 'Senaste avsnitt'} ·{' '}
-                {formatResumeTime(resume.positionSeconds)}
-              </CardDescription>
-            </div>
-            <Button onClick={handleResume}>
-              <Play className="size-4" />
-              Återuppta
-            </Button>
-          </CardHeader>
-        </Card>
-      )}
+        {resume && resume.trackId && (
+          <div className="sm:w-1/2">
+            <Card className="border-primary/40 bg-primary/5">
+              <CardHeader className="flex flex-row items-center justify-between gap-4 space-y-0">
+                <div>
+                  <CardTitle className="text-lg">Fortsätt lyssna</CardTitle>
+                  <CardDescription>
+                    {resume.trackTitle ?? 'Senaste avsnitt'} ·{' '}
+                    {formatResumeTime(resume.positionSeconds)}
+                  </CardDescription>
+                </div>
+                <Button onClick={handleResume}>
+                  <Play className="size-4" />
+                  Återuppta
+                </Button>
+              </CardHeader>
+            </Card>
+          </div>
+        )}
+      </div>
 
       {err && (
         <p className="text-destructive text-sm" role="alert">

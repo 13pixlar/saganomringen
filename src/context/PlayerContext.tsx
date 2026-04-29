@@ -236,10 +236,20 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     (seconds: number) => {
       const h = howlRef.current
       if (!h) return
+      const wasPlaying = h.playing()
       h.seek(seconds)
       setPosition(seconds)
       const t = tracksRef.current[currentIndex] ?? null
       if (t) persistPlayback(t, seconds)
+      // On iOS/Android, setting currentTime on a playing <audio> element can
+      // silently pause it without firing Howler's pause event. Resume if needed.
+      if (wasPlaying) {
+        setTimeout(() => {
+          if (howlRef.current && !howlRef.current.playing()) {
+            howlRef.current.play()
+          }
+        }, 200)
+      }
     },
     [currentIndex, persistPlayback],
   )
