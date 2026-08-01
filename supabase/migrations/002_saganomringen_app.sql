@@ -1,5 +1,5 @@
 -- Sagan om Ringen radioteater (1995): catalog + comments (prefix saganomringen_*)
--- Same Supabase project as lovecraft; separate tables.
+-- Shared Supabase project: audio (zcqoxogitimzsudnspgk).
 
 create extension if not exists pgcrypto;
 

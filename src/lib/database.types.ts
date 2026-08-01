@@ -1,3 +1,7 @@
+// Generated for shared Supabase project `audio` (zcqoxogitimzsudnspgk).
+// Regenerate: MCP `generate_typescript_types` on project zcqoxogitimzsudnspgk.
+// App code uses only saganomringen_* tables via src/lib/supabaseTables.ts.
+
 export type Json =
   | string
   | number

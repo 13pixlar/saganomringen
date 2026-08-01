@@ -58,7 +58,8 @@ Audio URLs in the client are **`/books/<filename>`** where `filename` is the DB 
 
 ## Supabase
 
-- You may use a **shared Supabase project** (e.g. with other sites) or a dedicated one; catalog data is **isolated** by table name prefix **`saganomringen_`**.
+- **Project:** shared **`audio`** (`zcqoxogitimzsudnspgk`, eu-north-1). See [`database.md`](database.md).
+- **Prefix:** **`saganomringen_*`** — table constants in [`src/lib/supabaseTables.ts`](src/lib/supabaseTables.ts).
 - **Tables**
   - `saganomringen_works` — PK `slug`, metadata, `sort_order`, `cover_filename`
   - `saganomringen_tracks` — FK `work_slug`, `sort_order`, `filename`, `title_sv`; unique `(work_slug, sort_order)` and `(work_slug, filename)`
